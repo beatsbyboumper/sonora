@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sonora - En Desarrollo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    /* Reset */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(135deg, #1a1a1a, #0a0a0a);
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      text-align: center;
+      background: rgba(30,30,30,0.85);
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.7);
+      max-width: 500px;
+      width: 90%;
+      position: relative;
+    }
+
+h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  background: linear-gradient(90deg, #ff5e62, #ff9966);
+  background-clip: text;              /* estándar */
+  -webkit-background-clip: text;      /* para Chrome/Safari */
+  color: transparent;                  /* fallback */
+  -webkit-text-fill-color: transparent; /* para Chrome/Safari */
+  -moz-background-clip: text;         /* para Firefox */
+  -moz-text-fill-color: transparent;  /* para Firefox */
+  margin-bottom: 20px;
+}
+
+
+    p {
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+      line-height: 1.5;
+      color: #ccc;
+    }
+
+    ul {
+      list-style: none;
+      text-align: left;
+      margin: 20px 0;
+    }
+
+    ul li {
+      margin-bottom: 10px;
+      padding-left: 20px;
+      position: relative;
+    }
+
+    ul li::before {
+      content: "🎵";
+      position: absolute;
+      left: 0;
+    }
+
+    .status {
+      margin-top: 30px;
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: #ff9966;
+      animation: pulse 1.5s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.6; transform: scale(1.05); }
+    }
+
+    /* Simple wave animation background */
+    .wave-bg {
+      position: absolute;
+      top: -50px;
+      left: -50px;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(255,150,102,0.15) 1%, transparent 1%) repeat;
+      background-size: 50px 50px;
+      animation: wave 10s linear infinite;
+      z-index: 0;
+      border-radius: 50%;
+    }
+
+    @keyframes wave {
+      0% { transform: translate(0,0) rotate(0deg); }
+      100% { transform: translate(-100px,-100px) rotate(360deg); }
+    }
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="wave-bg"></div>
+    <h1>Sonora</h1>
+    <p>La primera aplicación que convierte sonidos en activos digitales. <br>
+    Guarda, intercambia y utiliza sonidos en tu vida cotidiana.</p>
+
+    <ul>
+      <li>Wallet de sonidos única y segura</li>
+      <li>Intercambio y pago con SoundTokens</li>
+      <li>Valorización automática de tus activos</li>
+      <li>Royalties y registro en blockchain</li>
+      <li>Integración con servicios y aplicaciones</li>
+    </ul>
+
+    <div class="status">En desarrollo 🚧</div>
+  </div>
+
+  <script>
+    // Pequeña animación de texto para resaltar status
+    const status = document.querySelector('.status');
+    setInterval(() => {
+      status.textContent = status.textContent === "En desarrollo 🚧" ? "Próximamente 🎶" : "En desarrollo 🚧";
+    }, 3000);
+  </script>
+</body>
+</html>
